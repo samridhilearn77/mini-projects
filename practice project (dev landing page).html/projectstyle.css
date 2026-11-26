@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    color:white;
+    
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+.mainimage{
+    background-image: url("rear-view-programmer-working-all-night-long.jpg");
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.heading{
+   padding-top: 70px;
+   padding-left: 100px;
+   height:300px;
+   
+}
+.bigtext{
+    font-size: 72px;
+    color:white;
+}
+
+
+.blackbox{
+    background-color: black;
+ text-align: center;
+ height: 300px;
+ padding-top: 50px;
+}
+.blackbox h2{
+    font-size: 72px;
+}
+.blackbox span{
+    font-size: 144px;
+   
+}
+.secondpage{
+    height:100vh;
+  width: 100%;
+  display:flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+   
+}
+.div{
+    height:500px;
+    width: 380px;
+     background-color: #003459;
+      margin-top: 150px;
+       border-radius: 10px;
+       box-shadow: 10px 10px 20px rgba(55, 54, 54, 0.687);
+       transition: all 1s ease;
+}
+.innerdiv1{
+    height: 192px;
+    background-image: url("UX\ UI.jpeg");
+    background-position: center;
+    background-size: cover;
+     border-radius: 10px;
+}
+.innerdiv3{
+    height: 192px;
+        background-image: url("Web\ Design\ Houston\ Texas.jpeg");
+    background-position: center;
+    background-size: cover;
+      border-radius: 10px;
+}
+.innerdiv5{
+    height: 192px;
+        background-image: url("Explore\ the\ world\ of\ mobile\ apps\ with\ this\ board!.jpeg");
+    background-position: center;
+    background-size: cover;
+      border-radius: 10px;
+      text-align: center;
+
+    
+}
+.innerdiv2 h3{
+    font-size: 25px;
+    font-weight: 500;
+     text-align: center;
+     padding-bottom: 20px;
+     padding-top: 10px;
+}
+.innerdiv4 h3{
+    font-size: 25px;
+    font-weight: 500;
+     text-align: center;
+     padding-bottom: 20px;
+       padding-top: 10px;
+}
+.innerdiv6 h3{
+    font-size: 25px;
+    font-weight: 500;
+     text-align: center;
+     padding-bottom: 20px;
+       padding-top: 10px;
+}
+.para{
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+}
+.page3{
+height: 500px;
+width:100%;
+}
+.bluediv{
+    background-color: #007EA7;
+    height: 378px;
+    width:720px;
+    margin-top: 100px;
+     display: inline-block;
+   
+}
+.bluediv h4{
+     font-size: 50px;
+     text-align: center;
+     padding-bottom: 25px;
+     padding-top: 50px;
+      
+   
+}
+.bluediv p{
+    font-size: 25px;
+    font-weight: 300;
+    text-align: center;
+}
+.darkdiv h4{
+      font-size: 50px;
+     text-align: center;
+     padding-bottom: 25px;
+     padding-top: 50px;
+}
+.darkdiv p{
+    font-size: 25px;
+    font-weight: 300;
+    text-align: center;
+}
+.darkdiv{
+     background-color: #00171F;
+    height: 378px;
+    width:720px;
+    margin-top: 100px;
+    display: inline-block;
+   
+}
+.div:hover{
+    transform:scale(1.1);
+    box-shadow: 10px 10px 30px black ;
+}
+.page3{
+    display:flex;
+    justify-content: center;
+    
+}
+.credits{
+    background-color: black;
+    height:100px;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 300;
+}
